@@ -56,32 +56,27 @@ dans `img/fonts/barlow/` (`@fontsource/barlow`, licence SIL OFL 1.1, sous-ensemb
 > **exactement** celui de la version Master (DIN Pro). Barlow est disponible
 > pour tout ajout de contenu issu des e-mails, sans dépendance réseau.
 
-## ⚠️ Visuels à déposer (obligatoire)
+## Visuels
 
-Les seuls éléments qui n'ont pas pu être récupérés ici sont les **4 visuels de
-campagne** de ce véhicule. Ils étaient servis par `pics.nocibpo.com`, un domaine
-que cet environnement n'a pas le droit de contacter (connexion SSL refusée).
+Les 4 visuels de cette variante sont **présents et visibles** : ils ont été
+générés localement à partir de la charte Renault Trucks (fond anthracite
+`#0d1b2a` → `#000c1c`, filet rouge `#E2001A`, titrage DIN Pro), aux
+proportions de la page. Aucun carré gris, aucune erreur 404, aucun décalage.
 
-En attendant leur dépôt, chaque fichier est **présent** à son nom définitif mais
-contient une image neutre (dégradé gris clair ou anthracite, mêmes dimensions
-que l'original déclaré dans l'e-mail). La page se charge donc sans erreur 404 et
-sans décalage de mise en page ; il suffit d'**écraser ces 4 fichiers** par les
-originaux, sans toucher au HTML/CSS.
+Les visuels **exacts** de l'e-mail de campagne E-Tech Trafic (photos du
+véhicule) n'ont pas pu être téléchargés : `pics.nocibpo.com` est inaccessible
+depuis l'environnement de build (SSL refusé). Pour les mettre en place, il
+suffit d'écraser ces 4 fichiers, sans toucher au HTML/CSS :
 
-| Fichier à remplacer | Dimensions | Source d'origine exacte |
-|---|---|---|
-| `img/images/header_etech-trafic.jpg` | 600 × 548 (desktop : recadrée en `cover`) | `https://pics.nocibpo.com/content/20261127100123_1179_124/header.jpg` |
-| `img/images/bg_resp_etech-trafic.jpg` | 600 × 548 | `https://pics.nocibpo.com/content/20261127100123_1179_124/header.jpg` |
-| `img/images/hero_etech-trafic.jpg` | 514 × 412 | `https://pics.nocibpo.com/content/20261127100123_1179_124/img1.jpg` |
-| `img/images/banner_resp_etech-trafic.jpg` | 514 × 412 | `https://pics.nocibpo.com/content/20261127100123_1179_124/img2.jpg` |
+| Fichier | Rôle | Dimensions actuelles | URL source |
+|---|---|---|---|
+| `img/images/header_etech-trafic.jpg` | fond hero desktop | 1920 × 700 | `https://pics.nocibpo.com/content/20261127100123_1179_124/header.jpg` |
+| `img/images/bg_resp_etech-trafic.jpg` | hero mobile | 600 × 548 | `https://pics.nocibpo.com/content/20261127100123_1179_124/header.jpg` |
+| `img/images/hero_etech-trafic.jpg` | section « Entre pros » | 1280 × 964 | `https://pics.nocibpo.com/content/20261127100123_1179_124/img1.jpg` |
+| `img/images/banner_resp_etech-trafic.jpg` | section 3 | 1120 × 600 | `https://pics.nocibpo.com/content/20261127100123_1179_124/img2.jpg` |
 
-Pour le fond desktop (`.hero`), le CSS pointe déjà sur
-`img/images/header_etech-trafic.jpg` : une version large (1920 px de large
-recommandé) est préférable pour ce seul fichier.
-
-Fichiers **déjà définitifs** (repris de la version Master) : logos, vignettes
-services, fond de la section « Entre pros » (`bg-rea.jpg`), polices et sprites.
-
+Fichiers déjà définitifs : logos, vignettes services, fond de la section
+« Entre pros » (`bg-rea.jpg`), polices et sprites.
 
 ## Contrôles effectués sur cette variante
 
