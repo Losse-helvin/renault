@@ -88,3 +88,73 @@ seules retouches sont les préfixes de chemins (`../img/` → `img/images/`,
 `renault/hts-cache/`, `*.log`, `cookies.txt`, `essaiauto.fr.hts`,
 `www.googletagmanager.com/`, `Popover requires tooltip.html` et l'index HTTrack
 sont des artefacts de l'aspirateur / de la CMP, sans rapport avec la page.
+
+---
+
+# Variantes par véhicule
+
+Le projet a été dupliqué à l'identique pour deux campagnes. **Design, styles,
+scripts et structure strictement identiques** ; seuls les contenus changent
+(textes issus des e-mails de campagne, visuels, options du menu « Modèle »).
+
+| Variante | Véhicule | Source de contenu | Bouton `.btnrdv` |
+|---|---|---|---|
+| [`master-electrique/`](master-electrique/) | Renault Trucks Master électrique | `Renault Trucks Master électrique.html` | Demander un essai |
+| [`etech-trafic/`](etech-trafic/) | Renault Trucks E-Tech Trafic | `Renault Trucks E-Tech Trafic.html` | Échanger avec un conseiller |
+
+Chaque variante contient son propre `index.html`, `styles.css`, `script.js`,
+`img/` et un `README.md` détaillant les contenus adaptés, les contrôles de
+parité et les visuels à déposer.
+
+## Ce qui change d'une variante à l'autre
+
+- `<title>`, `alt` et visuel du hero (desktop + mobile) ;
+- accroche `p.sur-titre` ;
+- 3e paragraphe de la section « Entre pros » (nom du véhicule) ;
+- titre et texte de la section 3 (ex-« Thermique ou électrique ») ;
+- libellé des 3 boutons `.btnrdv` ;
+- options du menu « Modèle » (1 option par variante) ;
+- `background-image` du hero (CSS) → visuel de la campagne.
+
+## Ce qui ne change pas
+
+Hero « Pensez Renault Trucks. », formulaire 2 étapes et ses validations,
+bandeau de consentement, section services, footer et mentions légales,
+palette (`#E2001A`, `#262626`, `#f2f2f2`), typographies, espacements,
+animations, media queries, `script.js`.
+
+## Police Barlow
+
+Les e-mails utilisent Barlow (Google Fonts). Elle est embarquée en local dans
+`img/fonts/barlow/` (SIL OFL 1.1, sous-ensembles latin + latin-ext, poids
+400/500/600/700/800) et déclarée en tête de `styles.css` : plus aucune
+dépendance à `fonts.googleapis.com`. Les règles de la page n'y font pas appel,
+le rendu reste donc celui de la version Master (DIN Pro).
+
+## Visuels de campagne : action requise
+
+Les 4 visuels propres à chaque véhicule n'ont pas pu être téléchargés
+(`pics.nocibpo.com` est inaccessible depuis cet environnement : SSL refusé).
+Ils sont **présents sous leur nom définitif** avec une image neutre aux bonnes
+dimensions, donc la page s'affiche sans erreur ni décalage. Pour obtenir le
+rendu final, écraser ces fichiers par les originaux — voir le tableau dans le
+`README.md` de chaque variante (URL source exacte fournie).
+
+    master-electrique/img/images/header_master-electrique.jpg        600×548 (desktop : large)
+    master-electrique/img/images/bg_resp_master-electrique.jpg       600×548
+    master-electrique/img/images/hero_master-electrique.jpg          514×412
+    master-electrique/img/images/banner_resp_master-electrique.jpg   514×412
+    etech-trafic/img/images/header_etech-trafic.jpg                  600×548 (desktop : large)
+    etech-trafic/img/images/bg_resp_etech-trafic.jpg                 600×548
+    etech-trafic/img/images/hero_etech-trafic.jpg                    514×412
+    etech-trafic/img/images/banner_resp_etech-trafic.jpg             514×412
+
+## Contrôles des variantes
+
+- Comparaison par chemin DOM avec la version Master : **2 écarts par variante**,
+  uniquement les `background-image` du hero et du bandeau (visuels de la
+  campagne) — 0 écart de police, couleur, taille, marge, position ou animation.
+- `script.js` identique octet pour octet ; formulaire 2 étapes re-testé : OK.
+- `styles.css` = version Master au caractère près + bloc Barlow + un seul
+  chemin de fond modifié.
+- 128 références locales testées en HTTP : 128/128.
