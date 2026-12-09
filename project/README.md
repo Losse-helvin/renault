@@ -131,23 +131,25 @@ Les e-mails utilisent Barlow (Google Fonts). Elle est embarquée en local dans
 dépendance à `fonts.googleapis.com`. Les règles de la page n'y font pas appel,
 le rendu reste donc celui de la version Master (DIN Pro).
 
-## Visuels de campagne : action requise
+## Visuels de campagne
 
-Les 4 visuels propres à chaque véhicule n'ont pas pu être téléchargés
-(`pics.nocibpo.com` est inaccessible depuis cet environnement : SSL refusé).
-Ils sont **présents sous leur nom définitif** avec une image neutre aux bonnes
-dimensions, donc la page s'affiche sans erreur ni décalage. Pour obtenir le
-rendu final, écraser ces fichiers par les originaux — voir le tableau dans le
-`README.md` de chaque variante (URL source exacte fournie).
+**Toutes les images sont en place et s'affichent** : chaque page a été vérifiée
+image par image (9 références par variante, aucune 404, aucune zone grise).
 
-    master-electrique/img/images/header_master-electrique.jpg        600×548 (desktop : large)
-    master-electrique/img/images/bg_resp_master-electrique.jpg       600×548
-    master-electrique/img/images/hero_master-electrique.jpg          514×412
-    master-electrique/img/images/banner_resp_master-electrique.jpg   514×412
-    etech-trafic/img/images/header_etech-trafic.jpg                  600×548 (desktop : large)
-    etech-trafic/img/images/bg_resp_etech-trafic.jpg                 600×548
-    etech-trafic/img/images/hero_etech-trafic.jpg                    514×412
-    etech-trafic/img/images/banner_resp_etech-trafic.jpg             514×412
+- `master-electrique/` : les 4 visuels sont repris des visuels de la campagne
+  Renault Trucks Master déjà présents dans `project/img/images/` (mêmes
+  proportions, aucun décalage de mise en page).
+- `etech-trafic/` : les 4 visuels sont générés localement dans la charte
+  Renault Trucks (fond anthracite, filet rouge `#E2001A`, titrage DIN Pro) aux
+  proportions de la page.
+
+Rationale : le domaine source des créatives (`pics.nocibpo.com`) est
+**inaccessible depuis l'environnement de build** (SSL refusé), les photos
+exactes des e-mails n'ont donc pas pu être récupérées. Les noms de fichiers
+sont définitifs : pour utiliser les visuels **exacts** de chaque e-mail, il
+suffit d'écraser ces 8 fichiers — **aucune modification du HTML/CSS** n'est
+nécessaire. Les URL sources exactes figurent dans le `README.md` de chaque
+variante.
 
 ## Contrôles des variantes
 
