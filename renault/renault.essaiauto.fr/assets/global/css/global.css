@@ -1,0 +1,140 @@
+
+#realisation-block{
+    width:600px
+}
+@media (max-width: 600px) {
+    #realisation-block{
+        width:100%
+    }
+    #realisation-block img{
+        width:100%;
+    }
+}
+
+#realisation-block a:hover {
+    color: transparent;
+}
+#realisation-block a {
+    color: transparent;
+}
+#realisation-block span a, #realisation-block span a:hover {
+    color: #00ace0;
+}
+#realisation-block p {
+    text-align: center;
+    background-color: #FFF;
+    padding: 0em;/*6em*/
+    font-size: 1.2em;
+}
+#realisation-block p span {
+
+    font-size: 1.0em;/*1.5em*/
+    padding-top: 1em;
+    display: inline-block;
+
+}
+#recap {
+    text-align: center;
+}
+
+.auto_adresse{
+    position:relative;
+    display:block;
+}
+.auto_adresse input[type=text]{
+    width:100%
+}
+
+.auto_adresse .auto_complete{
+    display:none;
+    position:absolute;
+    right:0;
+    left:0;
+    border:1px solid #e3e3e3;
+    border-top:none;
+    background-color:#fff;
+    overflow-y:scroll;
+    z-index:5;
+    width:100%;
+}
+
+.auto_adresse .auto_complete ul{
+    list-style-type: none;
+    padding:0
+}
+
+.auto_adresse .auto_complete ul li a{
+    display:block;
+    padding: 10px 15px;
+    border-bottom:1px solid #ccc;
+    color:#888;
+    font-size:14px;
+    text-decoration:none
+}
+
+.auto_adresse .auto_complete ul li a:hover, .auto_adresse .auto_complete ul li.hover a{
+    background-color:#f2f2f2   ;
+    text-decoration:none;
+}
+
+
+.erreur{
+    color:#dc3545
+}
+
+/***cookie accept***/
+.accept_cookies {
+    position:fixed;
+    z-index:99;
+    bottom:0;
+    width:100%;
+    background-color:rgba(0,0,0,0.8);
+    color:#fff;
+    padding:22px;
+    font-size:0.8em;
+    text-align:center;
+}
+.accept_cookies a{
+    color:#058EC3
+}
+
+
+/*SMS VALIDATION*/
+.cm-bloc{
+    font-size:1.1em
+}
+.cm-bloc .form-control{
+    font-size:3em;
+    text-align:center;
+    height:auto
+}
+
+.cm-head{
+    font-size:2.2em;
+    margin : 0 ;
+    margin-top:.5em;
+}
+.cm-head .phone{
+    font-size:1.5em;
+}
+
+.modifPhoneCm{
+    color: #000;
+    text-decoration:underline;
+    display:block
+}
+
+.pin-group{
+    text-align:center;
+    margin-top:1em;
+}
+.pin-number{
+    display:inline-block;
+    width : 50px;
+    height:50px;
+    margin-right:10px;
+    border-radius:50px;
+    border:2px solid #555;
+    text-align:center;
+    font-size:2em
+}

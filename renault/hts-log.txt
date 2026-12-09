@@ -1,0 +1,16 @@
+HTTrack3.52-0 launched on Wed, 09 Dec 2026 15:14:16 at https://renault.essaiauto.fr/master?utm_campaign=2026-11-renault-master&utm_source=email&utm_medium=email&utm_term=6877&advc=1382-587-6877-24540-417718-0&avpid=cd83867d632d23ddf254dcd88957baf6b21ec5e034a1146221e6388e730989ac&pba=ef56335429444a467fa04c6d33d0380f&source=6877 +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2%f#f -F "Mozilla/5.0 (compatible; HTTrack/3.x; +https://www.httrack.com/)" -%F "<!-- Mirrored from {url} by HTTrack Website Copier/3.x [XR&CO], {date} -->" -%l "fr, en, *" https://renault.essaiauto.fr/master?utm_campaign=2026-11-renault-master&utm_source=email&utm_medium=email&utm_term=6877&advc=1382-587-6877-24540-417718-0&avpid=cd83867d632d23ddf254dcd88957baf6b21ec5e034a1146221e6388e730989ac&pba=ef56335429444a467fa04c6d33d0380f&source=6877#httrack-bundle=essaiauto.fr -O1 "C:\Mes Sites Web\Losse" +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+15:14:38	Error: 	"Bad Request" (400) at link https://www.googletagmanager.com/gtm.js?id= (from https://renault.essaiauto.fr/master?utm_campaign=2026-11-renault-master&utm_source=email&utm_medium=email&utm_term=6877&advc=1382-587-6877-24540-417718-0&avpid=cd83867d632d23ddf254dcd88957baf6b21ec5e034a1146221e6388e730989ac&pba=ef56335429444a467fa04c6d33d0380f&source=6877)
+15:15:02	Warning: 	File not parsed, looks like binary: https://renault.essaiauto.fr/assets/global/fonts/glyphicons/glyphicons-halflings-regular.woff2
+15:15:02	Warning: 	File not parsed, looks like binary: https://renault.essaiauto.fr/assets/global/fonts/fontawesome/fontawesome-webfont.woff2?v=4.7.0
+15:16:34	Error: 	"Not Found" (404) at link https://renault.essaiauto.fr/Popover requires tooltip.js (from https://renault.essaiauto.fr/assets/global/js/bootstrap.min.js)
+15:16:34	Error: 	"Not Found" (404) at link https://renault.essaiauto.fr/assets/global/css/fonts/DINPro.eot (from https://renault.essaiauto.fr/assets/global/css/fonts/dinpro.css)
+
+HTTrack Website Copier/3.52-0 mirror complete in 2 minutes 19 seconds : 126 links scanned, 122 files written (12635431 bytes overall) [12197254 bytes received at 87750 bytes/sec], 673187 bytes transferred using HTTP compression in 16 files, ratio 25%
+(3 errors, 2 warnings, 0 messages)

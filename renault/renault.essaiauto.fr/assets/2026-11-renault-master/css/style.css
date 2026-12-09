@@ -1,0 +1,158 @@
+/*
+    Créé le : 23-11-2026
+    Par : Alexis 
+*/
+
+@import url('../../global/css/fonts/dinpro.css');
+
+:root {
+    --rt-red: #E2001A;
+    --rt-dark: #262626;
+    --rt-grey: #f2f2f2;
+}
+
+html { font-size: 15px; line-height: 1.3; scroll-behavior: smooth; }
+body { font-family: "DIN Pro", Arial, sans-serif; font-size: 16px; color: #000; }
+b { font-weight: 700; }
+img { max-width: 100%; }
+
+.responsive { display: none; }
+.desktop { display: block; }
+
+/* Boutons
+   ========================================================================== */
+.btn-red {
+    display: inline-block;
+    background-color: var(--rt-red) !important;
+    color: #fff;
+    border: none;
+    border-radius: 0;
+    font-family: "DIN Pro", Arial, sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    padding: 14px 30px;
+    min-width: 240px;
+    transition: opacity .3s ease;
+}
+.btn-red:hover:not([disabled]) { opacity: .9; }
+.btn-red[disabled] { opacity: .5; cursor: not-allowed; }
+
+/* Hero
+   ========================================================================== */
+section.hero {
+    background: #202020 url("../img/header.jpg") center center / cover no-repeat;
+    min-height: 650px;
+    padding: 50px 0 80px 0;
+    color: #fff;
+}
+.hero-head { display: flex; align-items: center; gap: 60px; }
+.hero-head .logo { width: 80%; }
+.hero-head .badge { width: 270px; background: none; padding: 0; border-radius: 0; }
+.hero-accroche { margin-top: 380px; }
+.hero-accroche p { color: #fff; margin: 0; text-align: left; }
+.hero-accroche .sur-titre { font-size: 32px; font-weight: 300; }
+.hero-accroche .titre { font-size: 58px; font-weight: 700; line-height: 1.1; }
+.hero-accroche .txt-recap { font-size: 34px; font-weight: 600; line-height: 1.3; }
+
+/* Formulaire
+   ========================================================================== */
+.formulaire {
+    background: #fff;
+    padding: 24px 15px 20px;
+    margin-top: 90px;
+    text-align: center;
+    color: #000;
+    box-shadow: 0 0 20px rgba(0, 0, 0, .15);
+}
+.form-title { font-size: 16px; line-height: 1.3; margin-bottom: 20px; }
+.form-title span { color: var(--rt-red); font-weight: 700; }
+
+.formulaire .form-group { margin-bottom: 10px; }
+.formulaire .nom { padding-right: 5px; }
+.formulaire .prenom { padding-left: 5px; }
+.form-control {
+    background-color: var(--rt-grey) !important;
+    color: #000;
+    height: 44px;
+    padding: 10px 12px;
+    font-size: 14px;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+.form-control::placeholder { color: #555; }
+.formulaire .btn-red { width: 100%; min-width: 0; margin: 5px 0 10px; }
+
+#retour {
+    background: none;
+    border: none;
+    color: #555;
+    font-size: 13px;
+    text-decoration: underline;
+    margin-bottom: 10px;
+}
+.sub-cta { font-size: 10px; line-height: 1.3; color: #555; text-align: justify; }
+.sub-cta a { color: #555; text-decoration: underline; }
+
+/* Merci */
+.merci { text-align: left; padding: 30px 25px; }
+.merci p { font-size: 16px; color: #000; margin-bottom: 10px; }
+.merci .merci-titre { font-size: 32px; font-weight: 700; color: var(--rt-red); }
+
+/* Sections
+   ========================================================================== */
+.line { padding: 70px 0; }
+.line h2, .banner h2 {
+    font-size: 40px;
+    font-weight: 700;
+    text-transform: uppercase;
+    line-height: 1.1;
+    margin: 0 0 40px;
+}
+.line p, .banner p { font-size: 14px; line-height: 1.4; margin-bottom: 40px; }
+.pros .img { width: 100%; }
+
+.banner {
+    background: #1a1a1a url("../img/bg-rea.jpg") center center / cover no-repeat;
+    color: #fff;
+    padding: 80px 0;
+    min-height: 400px;
+}
+.banner h2 { color: #fff; margin-top: 0; }
+.banner p { color: #fff; }
+
+.services h2 { text-align: center; margin-bottom: 60px; }
+.card { border: 1px solid #ccc; margin-bottom: 30px; height: calc(100% - 30px); }
+.card img { width: 100%; display: block; }
+.card-body { padding: 20px 20px 25px; }
+.card h3 { font-size: 20px; font-weight: 700; margin: 0 0 10px; }
+.card p { font-size: 16px; margin: 0; }
+
+/* Footer
+   ========================================================================== */
+footer { background-color: var(--rt-dark); padding: 50px 0; color: #fff; }
+.logo-footer { width: 180px; margin-bottom: 20px; }
+footer .ml { font-size: 11px; line-height: 1.4; text-align: justify; }
+footer a { color: #fff; text-decoration: underline; }
+
+/* Media Queries
+   ========================================================================== */
+@media (min-width: 992px) {
+    .flex-center { display: flex; align-items: center; }
+    .services .row { display: flex; }
+}
+
+@media (max-width: 991px) {
+    .responsive { display: block; }
+    .desktop { display: none; }
+    section.hero { background: #fff; min-height: 0; padding: 0; }
+    .hero-resp img { width: 100%; display: block; }
+    .formulaire { margin: 0 0 30px; box-shadow: none; }
+    .line { padding: 50px 0; }
+    .line h2, .banner h2 { font-size: 30px; margin: 30px 0 30px; }
+    .banner { background: #fff; color: #000; padding: 0 0 40px; min-height: 0; }
+    .banner img.responsive { width: 100%; }
+    .banner h2, .banner p { color: #000; }
+    .btnrdv { width: 100%; }
+    .img-pad { padding-left: 15px; padding-right: 15px; }
+}
