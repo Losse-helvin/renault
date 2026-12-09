@@ -1,0 +1,3 @@
+const form=document.querySelector('#lead-form');
+form.addEventListener('submit',event=>{event.preventDefault();if(!form.reportValidity())return;const name=form.elements.prenom.value.trim();const feedback=form.querySelector('.form-feedback');feedback.textContent=`Merci ${name} ! Votre demande est bien enregistrée dans cette démonstration locale.`;form.reset();});
+document.querySelector('.menu').addEventListener('click',()=>{const nav=document.querySelector('.topbar nav');nav.style.display=nav.style.display==='flex'?'none':'flex';nav.style.position='absolute';nav.style.zIndex='9';nav.style.top='68px';nav.style.left='0';nav.style.right='0';nav.style.padding='22px';nav.style.background='#f7f8f5';nav.style.flexDirection='column';});
